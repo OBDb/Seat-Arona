@@ -2830,7 +2830,7 @@
   ]},
 { "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "3841"}, "freq": 30,
   "signals": [
-    {"id": "ARONA_ODO_V1", "path": "Trips", "fmt": { "len": 32, "blsb": true, "max": 429496729, "div": 10, "unit": "kilometers" }, "name": "Odometer", "suggestedMetric": "odometer"}
+    {"id": "ARONA_ODO_V1", "path": "Trips", "fmt": { "len": 32, "blsb": true, "max": 429496729, "div": 10, "unit": "kilometers" }, "name": "Odometer"}
   ]},
 { "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "3852"}, "freq": 1,
   "signals": [
